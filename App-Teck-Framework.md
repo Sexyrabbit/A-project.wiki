@@ -15,6 +15,7 @@ The App is based on Django(Python 2.7.10).
 * 身份证号：必须
 * 级别：必须
 
+
 ## 3.课程：
 * 名称：必须
 * 其他，待定
