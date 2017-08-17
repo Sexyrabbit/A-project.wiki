@@ -7,3 +7,5 @@
 [知乎：怎样使用github](https://www.zhihu.com/question/20070065)
 
 [需求分析怎么做，留待深入](https://www.zhihu.com/question/20407032)
+
+测试用账号密码 jason： admin / Diaosi123
