@@ -8,4 +8,4 @@
 
 [需求分析怎么做，留待深入](https://www.zhihu.com/question/20407032)
 
-测试用账号密码 jason： admin / Diaosi123
+测试用账号密码 jason - superuser： admin / Diaosi123
