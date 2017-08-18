@@ -8,4 +8,6 @@
 
 [需求分析怎么做，留待深入](https://www.zhihu.com/question/20407032)
 
+[知乎：什么是商业模式](https://www.zhihu.com/question/20755338)
+
 测试用账号密码 jason - superuser： admin / Diaosi123
