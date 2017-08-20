@@ -11,3 +11,5 @@
 [知乎：什么是商业模式](https://www.zhihu.com/question/20755338)
 
 测试用账号密码 jason - superuser： admin / Diaosi123
+
+use timezone.now() instead of datetime.now()
