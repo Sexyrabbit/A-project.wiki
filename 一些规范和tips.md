@@ -2,6 +2,8 @@ draft 持续更新，打造最有情怀的项目。。。笔芯
 
 合伙人机制／创业文化：以项目为第一位，互相信任，合伙人拥有平等股份，即使项目没有成功也不把身份带入生活，还是朋友。
 
+[利用bootstrap作为前端样式框架，利用gridsystem作为自适应，GridSystem传送门](http://www.runoob.com/bootstrap/bootstrap-grid-system.html)
+
 [文档语言： Markdown](http://www.jianshu.com/p/q81RER)
 
 [github tool for mac](https://desktop.github.com)
