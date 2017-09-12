@@ -12,7 +12,7 @@ draft 持续更新，
 
 [github 简明指南](http://www.runoob.com/manual/git-guide/)
 
-[知乎：怎样使用github](https://www.zhihu.com/question/20070065)
+[知乎 使用github](https://www.zhihu.com/question/20070065)
 
 [需求分析怎么做，留待深入](https://www.zhihu.com/question/20407032)
 
