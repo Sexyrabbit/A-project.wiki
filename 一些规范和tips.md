@@ -2,7 +2,7 @@ draft 持续更新，
 
 
 
-[利用bootstrap作为前端样式框架，利用gridsystem作为自适应，GridSystem传送门](http://www.runoob.com/bootstrap/bootstrap-grid-system.html)
+[bootstrap GridSystem](http://www.runoob.com/bootstrap/bootstrap-grid-system.html)
 
 [django admin更换主题]（https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/）
 
