@@ -6,6 +6,8 @@ draft 持续更新，
 
 [django admin更换主题](https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/)
 
+[django customize auth](https://docs.djangoproject.com/en/dev/topics/auth/customizing/)
+
 [文档语言： Markdown](http://www.jianshu.com/p/q81RER)
 
 [github tool for mac](https://desktop.github.com)
