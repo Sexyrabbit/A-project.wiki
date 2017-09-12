@@ -4,7 +4,7 @@ draft 持续更新，
 
 [bootstrap GridSystem](http://www.runoob.com/bootstrap/bootstrap-grid-system.html)
 
-[django admin更换主题]（https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/）
+[django admin更换主题](https://riccardo.forina.me/bootstrap-your-django-admin-in-3-minutes/)
 
 [文档语言： Markdown](http://www.jianshu.com/p/q81RER)
 
