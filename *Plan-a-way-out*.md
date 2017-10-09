@@ -4,9 +4,15 @@
 
 ![study and practice, years of it](https://d.ibtimes.co.uk/en/full/1478857/doctor-strange.jpg)
 
+### Rules
+
++ Get up early, don't waste time
++ No more posting, reduce QQ Wechat activity
+
+
 ### A 10 YEARS PROJECT 
 
 ## YEAR 1
 
-#DAY 1
+# DAY 1
 
