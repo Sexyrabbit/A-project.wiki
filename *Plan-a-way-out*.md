@@ -4,3 +4,9 @@
 
 ![study and practice, years of it](https://d.ibtimes.co.uk/en/full/1478857/doctor-strange.jpg)
 
+### A 10 YEARS PROJECT 
+
+## YEAR 1
+
+#DAY 1
+
