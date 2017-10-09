@@ -12,7 +12,5 @@
 
 ### A 10 YEARS PROJECT 
 
-## YEAR 1
 
-# DAY 1
 
