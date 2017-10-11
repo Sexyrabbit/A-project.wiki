@@ -6,9 +6,7 @@
 
 ### Rules
 
-+ Get up early, don't waste time
-+ No more posting, reduce QQ Wechat activity
-
++ what
 
 ### A 10 YEARS PROJECT 
 
