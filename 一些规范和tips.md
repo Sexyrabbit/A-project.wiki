@@ -23,3 +23,5 @@ draft 持续更新，
 测试用账号密码 jason - superuser： admin / Diaosi123
 
 use timezone.now() instead of datetime.now()
+
+connect: shawd4068.asiapac.nom
