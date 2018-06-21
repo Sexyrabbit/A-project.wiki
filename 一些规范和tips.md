@@ -25,3 +25,5 @@ draft 持续更新，
 use timezone.now() instead of datetime.now()
 
 connect: shawd4068.asiapac.nom
+
+[神经网络的层的定义](http://forums.fast.ai/t/dense-vs-convolutional-vs-fully-connected-layers/191/3)
